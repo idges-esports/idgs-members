@@ -1,3 +1,4 @@
 # idgs-members
 
-Scaffold landing in PR #1. Live now at https://idgs-members.vercel.app.
+IDGS members area. Next.js 15 + Supabase (email magic-link sign-in; SportsKeyz OIDC later).
+Live: https://idgs-members.vercel.app
